@@ -1,0 +1,14 @@
+@use "./_variables.scss" as *;
+
+:root {
+  --gap: #{$gap};
+}
+
+html,
+body,
+#app {
+  height: 100%;
+}
+* {
+  box-sizing: border-box;
+}
